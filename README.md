@@ -1,28 +1,30 @@
 ### Hi there! 👋
 
-<p>I'm Muhammad Athar, a Full Stack Software Engineer with 2.5+ years of experience building web applications and AI-powered solutions. I'm passionate about exploring emerging technologies, particularly Artificial Intelligence and Cybersecurity.</p>
+I'm Muhammad Athar, a Software Engineer with 3 years of experience building scalable web applications, backend systems, and AI-powered solutions. I'm passionate about exploring emerging technologies, particularly Artificial Intelligence and Cybersecurity.
 
-<h2>About Me</h2>
+## About Me
 
-<p>
-I enjoy building scalable applications, solving real-world problems, and exploring new technologies. Alongside my software development journey, I'm currently exploring Cybersecurity, AI Security, and Digital Forensics. I'm also interested in contributing to open-source projects, collaborating with developers, and continuously learning from the tech community.
-</p>
+I enjoy solving complex problems, designing scalable systems, and building products that deliver real-world value. Alongside software engineering, I'm currently exploring Cybersecurity, AI Security, and Digital Forensics. I'm also interested in open-source development, collaborating with the developer community, and continuously expanding my technical knowledge.
 
-<h2>Tech Stack & Tools</h2>
+## Tech Stack & Tools
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,typescript,python,nestjs,express,nodejs,react,nextjs,tailwind,vite,mongodb,php,laravel,mysql,postgresql,prisma,github,git,bitbucket,docker,aws,vercel,postman" />
+    <img src="https://skillicons.dev/icons?i=js,ts,python,php,react,nextjs,redux,tailwind,materialui,nodejs,express,nestjs,rails,fastapi,laravel,postgres,mongodb,mysql,redis,supabase,prisma,docker,aws,azure,git,github,gitlab,bitbucket,vercel,postman,jest" />
   </a>
 </p>
 
-<h2>Currently Exploring</h2>
+## AI & Emerging Technologies
+
+OpenAI · Gemini · Groq · Replicate · LangChain · LangGraph · MCP · Vector Databases · AI Agents
+
+## Currently Exploring
 
 - 🔐 Cybersecurity & Digital Forensics
-- 🤖 AI Security, LLMs & AI Agents
+- 🤖 AI Security & LLM Security
 - 🌍 Open Source Development & Contributions
-- 🚀 Building scalable and AI-powered applications
+- 🚀 Scalable Backend Systems & AI-powered Applications
 
-<h2>Let's Connect!</h2>
+## Let's Connect!
 
-<p>Always open to learning, collaborating, and contributing to interesting projects.</p>
+Always excited to learn, collaborate, share knowledge, and contribute to meaningful projects.
